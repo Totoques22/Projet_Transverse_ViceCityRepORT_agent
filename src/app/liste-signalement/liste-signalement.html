@@ -1,3 +1,33 @@
-<h1>liste-signalement works!</h1>
+    <main class="contenu">
 
-<div>test</div>
+        <!-- Partie signalements -->
+        <section class="section-signalements">
+            <h2>Liste des signalements</h2>
+            
+            <button (click)="chargerSignalements()">
+                Charger les signalements
+            </button>
+
+            <input
+            type="text"
+            placeholder="Recherche"
+            [(ngModel)]="recherche"
+            (input)="rechercherSignalement()">
+
+            <div id="liste-signalements">
+                <!--Remplacé par ts  -->
+                Chargement des signalements...
+            
+
+                <!-- Affichage des signalements -->
+                <div class="signalement" *ngFor="let signalement of SignalementsAffiche">
+                    <h3>{{ signalement.reference }}</h3>
+                    <p>Catégorie : {{ signalement.categorie }}</p>
+                    <p>Description : {{ signalement.description }}</p>
+                    <p>Quartier : {{ signalement.quartier }}</p>
+                    <p>Statut : {{ signalement.statut }}</p>
+                </div>
+            </div>
+        </section>
+
+    </main>

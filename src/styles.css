@@ -83,16 +83,11 @@ h1 {
 }
 
 #recherche-signalement {
-    width: 100%;
     padding: 12px;
     margin-bottom: 20px;
-    box-sizing: border-box;
-
     border: 4px solid var(--couleur-primaire-texte-bleu);
     border-radius: 8px;
-
     font-size: 16px;
-    outline: none;
 }
 
 #recherche-signalement:focus {
@@ -113,11 +108,19 @@ nav {
 }
 
 nav a {
-    text-decoration: none;
     color: var(--couleur-primaire-sous-texte);
     padding: 10px;
 }
 
 nav a:hover {
     color: var(--couleur-primaire-texte-bleu);
+}
+
+div{
+    gap : 10px;
+}
+
+button{
+    gap: 10px;
+    padding: 10px;
 }
